@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Oakspire (苍穹橡塔)</title>
+  <meta name="description" content="Oakspire Privacy Policy: 100% offline-playable 3D tree-climbing game with zero personal data collection, zero ads, and zero third-party tracking." />
+  <link rel="icon" type="image/png" href="assets/icon.png" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .privacy-article {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 56px 24px 88px;
+    }
+    .privacy-article h1 {
+      font-size: clamp(32px, 5vw, 44px);
+      font-weight: 900;
+      letter-spacing: -0.025em;
+      margin-bottom: 12px;
+      line-height: 1.15;
+    }
+    .pub-date {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 36px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+    }
+    .privacy-section {
+      margin-bottom: 34px;
+    }
+    .privacy-section h2 {
+      font-size: 20px;
+      font-weight: 800;
+      margin-bottom: 12px;
+      letter-spacing: -0.015em;
+    }
+    .privacy-section p {
+      color: var(--muted);
+      font-size: 15.5px;
+      line-height: 1.8;
+      margin-bottom: 14px;
+    }
+    .privacy-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px 24px;
+      box-shadow: var(--shadow-sm);
+      margin: 14px 0;
+    }
+    .privacy-card ul {
+      padding-left: 20px;
+      color: var(--muted);
+      line-height: 1.8;
+      font-size: 15px;
+    }
+    .privacy-card li {
+      margin-bottom: 10px;
+    }
+    .privacy-card li:last-child {
+      margin-bottom: 0;
+    }
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/icon.png" alt="Oakspire App Icon" />
+        <span>Oakspire</span>
+      </a>
+      <div class="nav-actions">
+        <a class="lang-switch" href="privacy.html" aria-label="Switch to Simplified Chinese">简体中文</a>
+        <a class="lang-switch" href="index.html">Back to Home</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="privacy-article">
+    <div class="pill">✦ Privacy Policy &amp; Data Statement</div>
+    <h1>Privacy Policy</h1>
+    <p class="pub-date">Effective Date: December 13, 2026 · Developer: tabenren · App: Oakspire (苍穹橡塔)</p>
+
+    <div class="privacy-section">
+      <h2>🔒 1. Overview — Zero Personal Data Collected</h2>
+      <p>
+        <strong>Oakspire</strong> is designed as a privacy-first, offline-playable 3D game. We do not require account registration, we do not operate developer-owned backend servers, and we do not collect, store, sell, or share any personally identifiable information.
+      </p>
+    </div>
+
+    <div class="privacy-section">
+      <h2>🧭 2. Device Motion Sensor (CoreMotion)</h2>
+      <div class="privacy-card">
+        <ul>
+          <li><strong>Real-Time Steering Only:</strong> Oakspire reads device tilt orientation locally via Apple's CoreMotion framework strictly to steer the squirrel while playing.</li>
+          <li><strong>Never Stored or Transmitted:</strong> Motion sensor readings are processed transiently in memory on your device and are never recorded, logged, or sent off your device.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="privacy-section">
+      <h2>☁️ 3. Local Save, Apple iCloud &amp; Game Center</h2>
+      <div class="privacy-card">
+        <ul>
+          <li><strong>Local Storage:</strong> Game progress (best altitude, banked acorns, unlocked characters, upgrade levels, and audio/motion preferences) is stored locally on your device.</li>
+          <li><strong>Optional Apple iCloud Key-Value Sync:</strong> If you are signed into iCloud on your device, Oakspire uses Apple's native <code>NSUbiquitousKeyValueStore</code> solely to synchronize your game progress across your own Apple devices. This data is governed by Apple's Privacy Policy and is inaccessible to the developer.</li>
+          <li><strong>Optional Game Center:</strong> If you are signed into Apple Game Center, your high-altitude score and milestones may be submitted to Game Center leaderboards and achievements under your Apple Account. You may disable Game Center anytime in iOS Settings.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="privacy-section">
+      <h2>🚫 4. Zero Advertisements &amp; Zero Third-Party Tracking</h2>
+      <p>
+        Oakspire contains zero third-party advertising SDKs, zero behavioral analytics, zero cross-app tracking, and zero data brokers.
+      </p>
+    </div>
+
+    <div class="privacy-section">
+      <h2>👨‍👩‍👧‍👦 5. General Audience &amp; Children's Privacy</h2>
+      <p>
+        Oakspire is rated 4+ and suitable for all ages. Because we do not collect any personal information from any user, we do not knowingly collect personal data from children.
+      </p>
+    </div>
+
+    <div class="privacy-section">
+      <h2>✉️ 6. Contact Us</h2>
+      <p>
+        If you have any questions about this Privacy Policy or Oakspire, please visit our official website at
+        <a href="https://oakspire.tabenren.com/" style="color: var(--primary); font-weight: 700;">oakspire.tabenren.com</a>.
+      </p>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p><strong>Oakspire (苍穹橡塔)</strong> · © 2026 tabenren · Zero Tracking · <a href="privacy.html">查看简体中文隐私声明</a></p>
+    </div>
+  </footer>
+</body>
+</html>
